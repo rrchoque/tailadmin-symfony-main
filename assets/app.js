@@ -7,4 +7,11 @@ import './stimulus_bootstrap.js';
  */
 import './styles/app.css';
 
+import Alpine from "alpinejs";
+import persist from "@alpinejs/persist";
+
+Alpine.plugin(persist);
+window.Alpine = Alpine;
+Alpine.start();
+
 console.log('This log comes from assets/app.js - welcome to AssetMapper! 🎉');
